@@ -1,0 +1,32 @@
+{
+ "name": "Resep Cepat",
+ "short_name": "Resep Cepat",
+ "description": "Tatalaksana farmakologis per penyakit, bisa ditambah sendiri dan tersinkron.",
+ "id": "/resep-cepat/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#1450b4",
+ "lang": "id",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
