@@ -23,10 +23,9 @@ Token tersimpan di perangkat. Jangan bagikan. Jangan menulis data pasien di entr
 
 D. MENGUNGGAH REFERENSI
 Tambah > Pilih berkas (.docx, .pdf berteks, .xlsx, .csv, .html, .txt, .md) atau Tempel teks. Periksa hasil bacaannya, lalu Simpan.
-Tombol Carikan di guideline mencari dosis yang kosong atau meragukan. Di versi ini perintahnya disalin, lalu dijalankan di Claude atau Gemini.
+Tombol Periksa ke guideline mencocokkan semua dosis dan protokol di satu kartu dengan pedoman resmi. Di versi ini perlu kunci API Claude, diisi satu kali (dibuat di platform.claude.com, ditagih terpisah dari langganan Claude). Kunci tersimpan di perangkat ini saja. Tanpa kunci, pakai Resep Cepat di Claude.
 Untuk Gemini dan Gemini Notebook (NotebookLM), pakai tombol Salin perintah supaya setiap dosis disertai kutipan sumbernya.
-Tombol Cocokkan dengan guideline asli memeriksa ringkasan terhadap dokumen aslinya.
-Berkas dibaca di perangkat dan tidak dikirim ke mana pun, kecuali Anda sendiri menempelkannya ke Claude.
+Berkas dibaca di perangkat dan tidak dikirim ke mana pun. Periksa ke guideline mengirim isi kartunya ke Claude.
 
 E. MEMPERBARUI
 Unggah ulang index.html, sw.js, pdf.min.js, dan pdf.worker.min.js. Buka aplikasi 1-2 kali saat online.
