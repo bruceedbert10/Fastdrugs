@@ -22,7 +22,9 @@ C. SINKRONISASI (sekali di tiap perangkat)
 Token tersimpan di perangkat. Jangan bagikan. Jangan menulis data pasien di entri.
 
 D. MENGUNGGAH REFERENSI
-Tambah > Pilih berkas (.docx, .pdf berteks, .txt, .md). Periksa hasil bacaannya, lalu Simpan.
+Tambah > Pilih berkas (.docx, .pdf berteks, .xlsx, .csv, .html, .txt, .md) atau Tempel teks. Periksa hasil bacaannya, lalu Simpan.
+Untuk Gemini dan Gemini Notebook (NotebookLM), pakai tombol Salin perintah supaya setiap dosis disertai kutipan sumbernya.
+Tombol Cocokkan dengan guideline asli memeriksa ringkasan terhadap dokumen aslinya.
 Berkas dibaca di perangkat dan tidak dikirim ke mana pun, kecuali Anda sendiri menempelkannya ke Claude.
 
 E. MEMPERBARUI
