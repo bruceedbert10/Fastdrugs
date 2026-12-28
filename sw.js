@@ -1,5 +1,5 @@
 /* Naikkan nomor versi setiap kali index.html diperbarui */
-const CACHE='resep-cepat-v4',PREFIX='resep-cepat-';
+const CACHE='resep-cepat-v5',PREFIX='resep-cepat-';
 const CORE=['./','index.html','manifest.webmanifest'],ICONS=['icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','pdf.min.js','pdf.worker.min.js'];
 /* Salinan halaman di IndexedDB: tetap ada walau aplikasi lain di alamat yang sama menghapus semua cache */
 const idb=()=>new Promise((ok,no)=>{const r=indexedDB.open('resep-cepat',1);r.onupgradeneeded=()=>r.result.createObjectStore('f');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});

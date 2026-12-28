@@ -23,6 +23,7 @@ Token tersimpan di perangkat. Jangan bagikan. Jangan menulis data pasien di entr
 
 D. MENGUNGGAH REFERENSI
 Tambah > Pilih berkas (.docx, .pdf berteks, .xlsx, .csv, .html, .txt, .md) atau Tempel teks. Periksa hasil bacaannya, lalu Simpan.
+Tombol Carikan di guideline mencari dosis yang kosong atau meragukan. Di versi ini perintahnya disalin, lalu dijalankan di Claude atau Gemini.
 Untuk Gemini dan Gemini Notebook (NotebookLM), pakai tombol Salin perintah supaya setiap dosis disertai kutipan sumbernya.
 Tombol Cocokkan dengan guideline asli memeriksa ringkasan terhadap dokumen aslinya.
 Berkas dibaca di perangkat dan tidak dikirim ke mana pun, kecuali Anda sendiri menempelkannya ke Claude.
